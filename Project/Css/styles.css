@@ -1,0 +1,274 @@
+/* 
+ css/styles.css 
+ Student Name: osama hamad
+ Student Id: 12325715
+*/
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;600;700;900&display=swap');
+
+:root {
+    --bg: #faf7f2;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --brand: #216869;
+    --brand-2: #49a078;
+    --card: #ffffff;
+    --border: #e9e3db;
+}
+
+/* --- General Styles --- */
+body {
+    margin: 0;
+    font-family: "Rubik", sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+
+}
+
+/* --- Header --- */
+.site-header {
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--bg);
+    padding: 0 5%;
+}
+
+.site-header h1 {
+    color: var(--brand);
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.site-header ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.site-header a {
+    text-decoration: none;
+    color: var(--brand);
+    font-weight: 700;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.site-header a:hover {
+    color: var(--brand-2);
+}
+
+/* --- Hero --- */
+.welcome {
+    height: 600px;
+    background: url("C:/Users/saber/OneDrive/Desktop/Project/Images/bg.jpg") center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.welcome #welcome-subtitle {
+    color: white;
+    font-size: 16px;
+    background-color: var(--brand-2);
+    border-radius: 25px;
+    padding: 5px 15px;
+    margin-bottom: 20px;
+}
+
+.welcome #welcome-title {
+    color: white;
+    font-size: 50px;
+    font-weight: 900;
+    margin: 10px 0;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+.welcome #welcome-description{
+    color: white;
+    font-size: 20px;
+    width: 60%;
+    margin: 20px auto;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+.welcome #welcome-menu {
+    display: inline-block;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    background-color: var(--brand);
+    border-radius: 25px;
+    padding: 12px 30px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.welcome #welcome-menu:hover {
+    background-color: var(--brand-2);
+}
+
+/* --- About --- */
+#about {
+    display: grid;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 5%;
+}
+@media (min-width: 900px) {
+    #about { grid-template-columns: 1fr 1fr; }
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--text);
+}
+
+#about-text { font-size: 18px; margin: 10px 0; }
+#about-note, .muted { color: var(--muted); font-size: 15px; }
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.button-group button {
+    background: var(--card);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 13px;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.button-group button:hover {
+    background-color: var(--brand);
+    color: white;
+}
+
+/* --- Menu --- */
+#menu-title {
+    font-size: 28px;
+    font-weight: 800;
+    max-width: 1200px;
+    margin: 60px auto 30px;
+    padding: 0 5%;
+}
+
+.menu {
+    display: grid;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    padding: 0 5%;
+}
+@media (min-width: 900px) {
+    .menu { grid-template-columns: repeat(3, 1fr); }
+}
+
+.menu-card, .menu-card2, .menu-card3 {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 24px;
+}
+
+.menu-card div, .menu-card2 div, .menu-card3 div {
+    line-height: 1.5;
+}
+
+.menu-card span, .menu-card2 span, .menu-card3 span {
+    float: right;
+    color: var(--brand);
+}
+
+/* --- Hours & Reserve --- */
+#hours {
+    display: grid;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 5%;
+}
+@media (min-width: 900px) {
+    #hours { grid-template-columns: 1fr 1fr; }
+}
+
+.hours-card, .Reserve-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* --- Find Us --- */
+.find-us {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 5%;
+}
+
+.find-us-wrapper {
+    display: grid;
+    gap: 24px;
+}
+@media (min-width: 900px) {
+    .find-us-wrapper { grid-template-columns: 1fr 1fr; }
+}
+
+.img1 {
+    height: 270px;
+    border-radius: 16px;
+    background: url("C:/Users/saber/OneDrive/Desktop/Project/Images/map.png") center/cover no-repeat;
+}
+
+/* --- Footer --- */
+.site-footer {
+    background: var(--bg);
+    border-top: 1px solid var(--border);
+    padding: 24px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.site-footer span {
+    color: var(--brand);
+    font-weight: 700;
+}
+/* 
+ css/styles.css 
+ Student Name: osama hamad
+ Student Id: 12325715
+*/
+
+:root {
+    --bg: #faf7f2;
+    --text: hwb(0 12% 88%);
+    --muted: #6b6b6b;
+    --brand: #216869;
+    --brand-2: #49a078;
+    --card: #ffffff;
+    --border: #e9e3db;
+}
+
